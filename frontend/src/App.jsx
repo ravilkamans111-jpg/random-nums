@@ -85,12 +85,6 @@ export default function App() {
 
         <HistoryPanel items={history} onClear={clearHistory} onReuse={reuse} />
       </main>
-
-      <footer className="page__foot">
-        <a href="/api/docs" target="_blank" rel="noreferrer">
-          API-документация
-        </a>
-      </footer>
     </div>
   )
 }
