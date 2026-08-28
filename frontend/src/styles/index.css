@@ -9,6 +9,7 @@
   --border-strong: rgba(255, 255, 255, 0.16);
   --text: #eef0f8;
   --text-dim: #9aa0b4;
+  --result: #ffffff;
   --accent: #7c8bff;
   --accent-2: #c084fc;
   --danger: #ff6b81;
@@ -30,6 +31,7 @@
     --border-strong: rgba(15, 18, 40, 0.16);
     --text: #14172a;
     --text-dim: #5b6178;
+    --result: #14172a;
     --accent: #4f46e5;
     --accent-2: #a21caf;
     --shadow: 0 30px 70px -25px rgba(40, 30, 90, 0.25);
@@ -270,10 +272,7 @@ body {
   font-size: clamp(2.6rem, 12vw, 3.8rem);
   font-weight: 700;
   line-height: 1;
-  background: linear-gradient(100deg, var(--accent), var(--accent-2));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--result);
 }
 
 .result__grid {
@@ -289,7 +288,7 @@ body {
   font-family: var(--mono);
   font-size: 1rem;
   font-weight: 600;
-  color: var(--text);
+  color: var(--result);
   background: rgba(124, 139, 255, 0.13);
   border: 1px solid var(--border-strong);
   border-radius: 9px;
